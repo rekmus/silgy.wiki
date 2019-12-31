@@ -4,7 +4,7 @@
 
 Scans query string for *param* and if found, URI-decodes it, and copies its value to *variable*. For POST, PUT and DELETE methods it assumes query string is in payload.
 
-QSVAL is just a typedef for C-style string, long enough to hold the value, as QS makes the check.  
+QSVAL is just a typedef for C-style string, long enough to hold the value, as QS makes the check. By default it is 255 bytes. For longer texts see [QS_TEXT](https://github.com/silgy/silgy/wiki/QS_TEXT).
 
 ### Returns
 
@@ -18,7 +18,7 @@ if ( QS("firstname", qs_firstname) )
     OUT("<p>Welcome %s!</p>", qs_firstname);
 ```
 
-QS comes in four SQL- and XSS-injection security flavours:  
+QS family comes in four SQL- and XSS-injection security flavours:  
   
 QS - default - behaviour depends on QS_DEF_xxx [compilation switch](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) (by default it's QS_DEF_HTML_ESCAPE).
 
