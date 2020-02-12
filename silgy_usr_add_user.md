@@ -1,4 +1,4 @@
-### `int silgy_usr_add_user(int ci, bool use_qs, const char *login, const char *email, const char *name, const char *passwd, const char *phone, const char *lang, const char *tz, const char *about, char group_id, char auth_level)`
+### `int silgy_usr_add_user(int ci, bool use_qs, const char *login, const char *email, const char *name, const char *passwd, const char *phone, const char *lang, const char *tz, const char *about, char group_id, char auth_level, char status)`
 
 ### Description
 
@@ -34,8 +34,6 @@ and optionally:
 * tz
 * about
 * message
-
-Users created with `silgy_usr_add_user` get status=USER_STATUS_PASSWORD_CHANGE, which will force password change upon their first login.
 
 Unless DONT_NOTIFY_NEW_USER is defined, and if email is present, new user will be notified about their new account and password.
 
