@@ -4,6 +4,15 @@
 
 Converts zero-terminated *src* as markdown to HTML and writes up to *len* bytes of the converted text to *dest*. *dest* is always zero-terminated.
 
+The following tags are supported:
+
+* paragraph (p)
+* headers 1-4 (h1...h4)
+* bold (b)
+* italic (i)
+* underline (u)
+* unordered list (ul)
+
 ### Returns
 
 Returns *dest*.
