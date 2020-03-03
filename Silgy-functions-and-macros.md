@@ -200,6 +200,7 @@ Name|Description
 [silgy_message](https://github.com/silgy/silgy/wiki/silgy_message)|Returns an error message
 [silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
+[silgy_render_md](https://github.com/silgy/silgy/wiki/silgy_render_md)|Converts markdown text into HTML
 [silgy_sql_esc](https://github.com/silgy/silgy/wiki/silgy_sql_esc)|SQL-escapes string
 [STR](https://github.com/silgy/silgy/wiki/STR)|Returns string version depending on session or user agent's language
 [urlencode](https://github.com/silgy/silgy/wiki/urlencode)|URI-encodes string
