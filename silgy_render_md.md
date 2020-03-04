@@ -11,7 +11,10 @@ The following tags are supported:
 * bold (b)
 * italic (i)
 * underline (u)
+* ordered list (ol)
 * unordered list (ul)
+
+The additional feature is double dash (--) convertion to ndash.
 
 ### Returns
 
