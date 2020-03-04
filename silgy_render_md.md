@@ -11,6 +11,7 @@ The following tags are supported:
 * bold (b)
 * italic (i)
 * underline (u)
+* monospace (code)
 * ordered list (ol)
 * unordered list (ul)
 
