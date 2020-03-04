@@ -2,7 +2,7 @@
 
 ### Description
 
-Converts zero-terminated *src* as markdown to HTML and writes up to *len* bytes of the converted text to *dest*. *dest* is always zero-terminated.
+Converts zero-terminated *src* interpreted as [markdown](https://en.wikipedia.org/wiki/Markdown) to HTML and writes up to *len* bytes of the converted text to *dest*. *dest* is always zero-terminated.
 
 The following tags are supported:
 
