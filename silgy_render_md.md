@@ -14,7 +14,7 @@ The following tags are supported:
 * ordered list (ol)
 * unordered list (ul)
 
-The additional feature is double dash (--) convertion to ndash.
+The additional feature is double hyphen (--) convertion to ndash.
 
 ### Returns
 
