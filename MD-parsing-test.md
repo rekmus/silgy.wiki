@@ -7,7 +7,7 @@ It's a paragraph.
 
 Paragraph with **bold**. Escaped \* asterisk.
 
-*lone italic paragraph*
+*Lone italic paragraph*
 
 1. First
 1. Numbered
