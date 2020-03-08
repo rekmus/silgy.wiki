@@ -1,15 +1,17 @@
-* lista
-* nienumerowana
+## Second order header
 
-Akapit.
+* unordered
+* list
 
-Akapit z **wytłuszczeniem**.
+It's a paragraph.
 
-*kursywa*.
+Paragraph with **bold**. Escaped \* asterisk.
 
-1. Lista
-1. Numerowana
-1. Trzecia
+*lone italic paragraph*
+
+1. First
+1. Numbered
+1. List
 
 Akapit przed listą bez wolnej linii:
 * druga
