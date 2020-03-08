@@ -5,7 +5,7 @@
 
 It's a paragraph.
 
-Paragraph with **bold**. Escaped \* asterisk.
+Paragraph with **bold**. Escaped \* asterisk. This is a backslash \\.
 
 *Lone italic paragraph*
 
@@ -13,17 +13,17 @@ Paragraph with **bold**. Escaped \* asterisk.
 1. Numbered
 1. List
 
-Akapit przed listą bez wolnej linii:
-* druga
-* lista
-* nienumerowana z *italikiem*
+Paragraph before list without an empty line:
+* second
+* unordered
+* list with *italic*
 
-Specjalnie złamana  
-linia
+Purposely broken  
+line
 
-Przypadkowo złamana
-linia
+Accidentally broken
+line
 
-1. Pierwsza
-2. Druga
-Od razu za listą z _podkreśleniem_.
+1. First
+2. Second
+Immediately after the list with _underline_.
