@@ -1,7 +1,7 @@
 ### Third order header
 
 * unordered
-* list
+* list with -- (ndash)
 
 It's a paragraph.
 
