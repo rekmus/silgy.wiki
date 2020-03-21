@@ -31,6 +31,7 @@ Name|Description
 [ID](https://github.com/silgy/silgy/wiki/ID)|Last part of URI
 [QS](https://github.com/silgy/silgy/wiki/QS)|Retrieves string value from query string
 [QS_TEXT](https://github.com/silgy/silgy/wiki/QS_TEXT)|Retrieves text from query string
+[QSB](https://github.com/silgy/silgy/wiki/QSB)|Retrieves boolean value from query string
 [QSD](https://github.com/silgy/silgy/wiki/QSD)|Retrieves double value from query string
 [QSF](https://github.com/silgy/silgy/wiki/QSF)|Retrieves float value from query string
 [QSI](https://github.com/silgy/silgy/wiki/QSI)|Retrieves integer value from query string
