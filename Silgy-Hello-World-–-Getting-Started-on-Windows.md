@@ -29,3 +29,7 @@ silgy
 You should see something like this:
 
 <img src="https://minishare.com/show?p=v1EcflRY&i=2">
+
+## Note
+
+As Windows lacks POSIX queues, it's not possible to use [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-ASYNC) here.
