@@ -2,7 +2,7 @@
 
 ### Description
 
-Renders HTML from the markdown snippet and writes it to the output buffer. Snippet means content read from the file in `snippets` directory. It is a hybrid solution, allowing mixed – partly rendered, partly static – content in one server response. Maximum rendered HTML length is TMP_BUFSIZE bytes.
+Renders HTML from the markdown snippet and writes the result to the output buffer. Snippet means content read from the file in `snippets` directory. It is a hybrid solution, allowing mixed – partly rendered, partly static – content in one server response. Maximum rendered HTML length is TMP_BUFSIZE bytes.
 
 Rendering is done by [silgy_render_md](https://github.com/silgy/silgy/wiki/silgy_render_md).
 
