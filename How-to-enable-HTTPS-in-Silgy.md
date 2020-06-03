@@ -22,11 +22,17 @@ g++ silgy_app.cpp \
 -o ../bin/silgy_app
 ```
 
-### 3. Get a certificate and the key pair
+### 3. Update `silgy_app.h`
+
+```
+#define HTTPS
+```
+
+### 4. Get a certificate and the key pair
 
 [Let's Encrypt](https://letsencrypt.org/) is a good place to get one for free. Their certs are accepted by all popular browsers.
 
-### 4. Update configuration
+### 5. Update configuration
 
 Set *certFile*, *keyFile* and optionally *certChainFile* in `$SILGYDIR/bin/silgy.conf`:
 
