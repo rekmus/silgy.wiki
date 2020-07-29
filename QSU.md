@@ -2,7 +2,7 @@
 
 ### Description
 
-Scans query string for *param* and if found, converts it to int and copies to *value*. For POST, PUT and DELETE methods it assumes query string is in payload.
+Scans query string for *param* and if found, converts it to unsigned integer and copies to *value*. For POST, PUT and DELETE methods it assumes query string is in payload.
 
 ### Returns
 
