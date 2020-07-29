@@ -35,6 +35,7 @@ Name|Description
 [QSD](https://github.com/silgy/silgy/wiki/QSD)|Retrieves double value from query string
 [QSF](https://github.com/silgy/silgy/wiki/QSF)|Retrieves float value from query string
 [QSI](https://github.com/silgy/silgy/wiki/QSI)|Retrieves integer value from query string
+[QSU](https://github.com/silgy/silgy/wiki/QSU)|Retrieves unsigned integer value from query string
 [REQ](https://github.com/silgy/silgy/wiki/REQ)|Compares the first part of request URI with string
 [REQ_BOT](https://github.com/silgy/silgy/wiki/REQ_BOT)|Answers whether request is from a bot
 [REQ_DATA](https://github.com/silgy/silgy/wiki/REQ_DATA)|Request payload
