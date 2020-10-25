@@ -12,6 +12,6 @@ Returns *true* if param is present in query string, otherwise *false*.
 ```source.c++
 unsigned page;
 
-if ( !QSI("page", &page) )
+if ( !QSU("page", &page) )
     page = 1;
 ```
